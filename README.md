@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Matheus Justino, a 21yo data science student based in Brazil.
+I'm Matheus Justino, a 22yo data science student based in Brazil.
 
 Currently focused on urban and environmental analysis, remote sensing, and data analytics projects.
 
